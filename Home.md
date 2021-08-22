@@ -1,7 +1,7 @@
 Welcome to the Tableau-CitiBike-Visualization wiki!
 
 ## Tableau Content and Layout
-1. Introduction
+- Introduction
   * Text block
 
 2. Popular Stations
